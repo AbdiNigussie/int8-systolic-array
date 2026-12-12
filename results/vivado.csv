@@ -1,0 +1,5 @@
+tool,part,stage,top,parameter,banks,ns,setup_slack_ns,hold_slack_ns,lut_sites,ff,bram_tiles,dsp,placement,routable,routed,errors,lut_memory,setup_from,setup_to,data_ns,logic_ns,route_ns
+2024.1,xc7z010iclg225-1L,route_design,stream,4,1,10.0,-1.295,0.165,2429,1270,0,0,Default,3012,3012,0,0,to_run_reg[12]/C,array_core/row[0].col[1].acc_reg[29]/D,11.273,4.792,6.481
+2024.1,xc7z010iclg225-1L,route_design,stream,4,2,10.0,-1.484,0.100,2933,777,0,0,Default,3684,3684,0,512,rd_reg_rep__3/C,array_core/row[0].col[0].acc_reg[29]/D,11.509,5.137,6.372
+2024.1,xc7z010iclg225-1L,route_design,stream,8,1,10.0,-1.748,0.174,8251,4043,0,0,Default,10444,10444,0,0,to_run_reg[12]/C,array_core/row[7].col[0].acc_reg[29]/D,11.726,4.951,6.775
+2024.1,xc7z010iclg225-1L,route_design,stream,8,2,10.0,-1.974,0.071,9363,3045,0,0,Default,12006,12006,0,1024,phase_reg[2]_rep/C,array_core/row[1].col[0].acc_reg[29]/D,11.952,4.635,7.317

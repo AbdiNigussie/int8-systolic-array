@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="780" height="400" viewBox="0 0 780 400">
+<rect width="780" height="400" fill="#f9fbfd" rx="12"/>
+<g font-family="Arial, sans-serif" fill="#1d3246">
+<text x="26.0" y="32.0" font-size="21" text-anchor="start" font-weight="700">Streaming INT8 matrix product · 32 × 32 × 128</text>
+<text x="26.0" y="54.0" font-size="13" text-anchor="start" font-weight="400">Measured RTL ticks including padded input, skew, clear and result drain. Lower is faster.</text>
+<text x="26.0" y="102.0" font-size="12" text-anchor="start" font-weight="700">Elapsed cycles</text>
+<rect x="34.0" y="70" width="11" height="11" rx="2" fill="#105f97"/>
+<text x="51.0" y="80.0" font-size="13" text-anchor="start" font-weight="400">4 × 4 · 1 bank</text>
+<rect x="214.0" y="70" width="11" height="11" rx="2" fill="#c14827"/>
+<text x="231.0" y="80.0" font-size="13" text-anchor="start" font-weight="400">4 × 4 · 2 banks</text>
+<rect x="394.0" y="70" width="11" height="11" rx="2" fill="#07836e"/>
+<text x="411.0" y="80.0" font-size="13" text-anchor="start" font-weight="400">8 × 8 · 1 bank</text>
+<rect x="574.0" y="70" width="11" height="11" rx="2" fill="#724aac"/>
+<text x="591.0" y="80.0" font-size="13" text-anchor="start" font-weight="400">8 × 8 · 2 banks</text>
+<path d="M92 320.0H722" stroke="#cfdae4"/>
+<text x="80.0" y="324.0" font-size="12" text-anchor="end" font-weight="400">0</text>
+<path d="M92 269.5H722" stroke="#cfdae4"/>
+<text x="80.0" y="273.5" font-size="12" text-anchor="end" font-weight="400">10000</text>
+<path d="M92 219.0H722" stroke="#cfdae4"/>
+<text x="80.0" y="223.0" font-size="12" text-anchor="end" font-weight="400">20000</text>
+<path d="M92 168.5H722" stroke="#cfdae4"/>
+<text x="80.0" y="172.5" font-size="12" text-anchor="end" font-weight="400">30000</text>
+<path d="M92 118.0H722" stroke="#cfdae4"/>
+<text x="80.0" y="122.0" font-size="12" text-anchor="end" font-weight="400">40000</text>
+<text x="92.0" y="343.0" font-size="12" text-anchor="middle" font-weight="400">4</text>
+<text x="298.7" y="343.0" font-size="12" text-anchor="middle" font-weight="400">8</text>
+<text x="505.3" y="343.0" font-size="12" text-anchor="middle" font-weight="400">16</text>
+<text x="712.0" y="343.0" font-size="12" text-anchor="middle" font-weight="400">32</text>
+<circle cx="92.0" cy="159.4" r="3" fill="#105f97"><title>31808</title></circle>
+<path d="M92.0 159.4 L298.7 203.3" stroke="#105f97" stroke-width="2.4"/>
+<circle cx="298.7" cy="203.3" r="3" fill="#105f97"><title>23104</title></circle>
+<path d="M298.7 203.3 L505.3 225.3" stroke="#105f97" stroke-width="2.4"/>
+<circle cx="505.3" cy="225.3" r="3" fill="#105f97"><title>18752</title></circle>
+<path d="M505.3 225.3 L712.0 236.3" stroke="#105f97" stroke-width="2.4"/>
+<circle cx="712.0" cy="236.3" r="3" fill="#105f97"><title>16576</title></circle>
+<circle cx="92.0" cy="227.2" r="3" fill="#c14827"><title>18368</title></circle>
+<path d="M92.0 227.2 L298.7 242.1" stroke="#c14827" stroke-width="2.4"/>
+<circle cx="298.7" cy="242.1" r="3" fill="#c14827"><title>15424</title></circle>
+<path d="M298.7 242.1 L505.3 244.7" stroke="#c14827" stroke-width="2.4"/>
+<circle cx="505.3" cy="244.7" r="3" fill="#c14827"><title>14912</title></circle>
+<path d="M505.3 244.7 L712.0 246.0" stroke="#c14827" stroke-width="2.4"/>
+<circle cx="712.0" cy="246.0" r="3" fill="#c14827"><title>14656</title></circle>
+<circle cx="92.0" cy="244.9" r="3" fill="#07836e"><title>14864</title></circle>
+<path d="M92.0 244.9 L298.7 268.2" stroke="#07836e" stroke-width="2.4"/>
+<circle cx="298.7" cy="268.2" r="3" fill="#07836e"><title>10256</title></circle>
+<path d="M298.7 268.2 L505.3 279.8" stroke="#07836e" stroke-width="2.4"/>
+<circle cx="505.3" cy="279.8" r="3" fill="#07836e"><title>7952</title></circle>
+<path d="M505.3 279.8 L712.0 285.7" stroke="#07836e" stroke-width="2.4"/>
+<circle cx="712.0" cy="285.7" r="3" fill="#07836e"><title>6800</title></circle>
+<circle cx="92.0" cy="271.6" r="3" fill="#724aac"><title>9584</title></circle>
+<path d="M92.0 271.6 L298.7 287.6" stroke="#724aac" stroke-width="2.4"/>
+<circle cx="298.7" cy="287.6" r="3" fill="#724aac"><title>6416</title></circle>
+<path d="M298.7 287.6 L505.3 289.5" stroke="#724aac" stroke-width="2.4"/>
+<circle cx="505.3" cy="289.5" r="3" fill="#724aac"><title>6032</title></circle>
+<path d="M505.3 289.5 L712.0 290.5" stroke="#724aac" stroke-width="2.4"/>
+<circle cx="712.0" cy="290.5" r="3" fill="#724aac"><title>5840</title></circle>
+<text x="406.0" y="376.0" font-size="14" text-anchor="middle" font-weight="600">Input or output service budget (bytes per cycle)</text>
+</g></svg>

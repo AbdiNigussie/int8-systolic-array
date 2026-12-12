@@ -1,0 +1,2 @@
+PASS D=8 matrices=300 tile_outputs_checked=68288 stall_cycles=10791
+PASS wrap result=16384 clear priority checked
